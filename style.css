@@ -1,1 +1,82 @@
-/* Your code goes here */
+/* Your code g/* ---------- Global ---------- */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #ffeaea; /* soft pink background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Center content containers */
+body > * {
+    text-align: center;
+}
+
+/* ---------- H2s ---------- */
+h2 {
+    font-size: 1.8rem;
+    color: #6b3e26; /* rich brown for text */
+    margin-bottom: 1rem;
+}
+
+/* ---------- Forms ---------- */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff0f5; /* very soft pink */
+    border: 2px solid #d49ba2; /* muted pink border */
+    border-radius: 12px;
+    padding: 25px 40px;
+    box-shadow: 8px 8px 0px #a26b58; /* warm brown shadow */
+    gap: 15px; /* space between inputs */
+    margin-top: 1rem;
+}
+
+/* Labels */
+label {
+    font-weight: 600;
+    color: #6b3e26; /* brown */
+    margin-bottom: 5px;
+}
+
+/* Text input */
+input[type="text"] {
+    padding: 10px 12px;
+    font-size: 1rem;
+    border: 1px solid #d49ba2;
+    border-radius: 8px;
+    width: 220px;
+    outline: none;
+    transition: border 0.2s;
+}
+
+input[type="text"]:focus {
+    border-color: #a26b58; /* darker brown on focus */
+}
+
+/* Submit button */
+input[type="submit"] {
+    padding: 10px 20px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #d49ba2; /* soft pink */
+    color: #6b3e26; /* brown text */
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+input[type="submit"]:hover {
+    background-color: #a26b58; /* warm brown hover */
+    transform: scale(1.05);
+}
+
+input[type="submit"]:active {
+    transfor
+oes here */

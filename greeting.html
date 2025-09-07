@@ -3,10 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Greeting Page</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Your code goes here -->
+    <h2 id="friend-greeting"></h2>
+
+    <form id="madlib-form">
+        <label for="verb">Past tense verb:</label>
+        <input type="text" id="verb" placeholder="e.g., ran">
+
+        <label for="adjective">Adjective:</label>
+        <input type="text" id="adjective" placeholder="e.g., lazily">
+
+        <input type="submit" value="Create Mad Lib">
+    </form>
+
     <script src="greeting.js"></script>
 </body>
 </html>
